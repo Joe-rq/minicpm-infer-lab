@@ -1,0 +1,1966 @@
+{
+  "schema_version": 1,
+  "note": "公开版：anchors 只保留取值，内部出处说明已略去；facts、metax、tianshu、sources 与参赛提交所用的冻结数据相同。",
+  "anchors": {
+    "acc.batch": "8",
+    "acc.level": "3",
+    "acc.line": "0.95",
+    "acc.max_tokens": "32768",
+    "acc.official_base": "0.962",
+    "acc.official_base_frac": "101/105",
+    "acc.pass_correct": "100",
+    "acc.pass_correct_frac": "100/105",
+    "acc.questions": "105",
+    "acc.temperature": "1.0",
+    "acc.timeout": "3600",
+    "acc.top_p": "0.95",
+    "blockq.bench_16k1_fl16": "2.58",
+    "blockq.bench_16k1_fl8": "2.32",
+    "blockq.bench_16k2_fl16": "2.58",
+    "blockq.bench_16k2_fl8": "2.31",
+    "blockq.bench_4k1_fl16": "2.44",
+    "blockq.bench_4k1_fl8": "2.24",
+    "env.corex": "4.5.0",
+    "env.dataset_sha_tail": "6132",
+    "env.driver": "3.8.30",
+    "env.evalscope": "1.11.1",
+    "env.flaggems_tag": "v5.3.5",
+    "env.gpu_mem_util": "0.85",
+    "env.hw": "C500",
+    "env.hw_gb": "64",
+    "env.ixml": "4.4.0",
+    "env.kv_base": "521,840",
+    "env.kv_fork": "521,936",
+    "env.max_model_len": "131072",
+    "env.port": "9031",
+    "env.python": "3.12",
+    "env.torch": "2.8.0+metax3.7.0.7",
+    "env.triton": "3.0.0+metax3.7.0.7",
+    "env.ts_hw": "BI-V150",
+    "env.ts_mem": "32",
+    "env.vllm": "0.24.0",
+    "env.vllm_full": "0.24.0+empty",
+    "mech.block_m_from": "16",
+    "mech.block_m_to": "128",
+    "mech.block_q_from": "2",
+    "mech.block_q_to": "16",
+    "mech.chunk_tokens": "4400",
+    "mech.dispatch_lines": "10",
+    "mech.dtoh_after": "1",
+    "mech.dtoh_before": "43",
+    "mech.dtoh_gap_ms": "824",
+    "mech.gqa": "8:1",
+    "mech.grid_fork_total": "2,050",
+    "mech.grid_fork_x": "1025",
+    "mech.grid_q": "8,193",
+    "mech.grid_q_plain": "8193",
+    "mech.grid_total": "16,386",
+    "mech.host_share": "8.9",
+    "mech.idle_after": "1.83",
+    "mech.idle_before": "12.08",
+    "mech.kernel_ab": "12/12",
+    "mech.kv_heads": "2",
+    "mech.layers": "42",
+    "mech.match": "4",
+    "mech.mismatch": "0",
+    "mech.patch_add": "+13",
+    "mech.patch_del": "−6",
+    "mech.patch_hunks": "4",
+    "mech.probe_flip": "2/7",
+    "mech.q_heads": "16",
+    "mech.scan_after": "2",
+    "mech.scan_before": "42",
+    "mech.step_after": "184.1",
+    "mech.step_before": "207.6",
+    "mech.step_delta": "−11.3",
+    "metax.acc.correct_span": "1",
+    "pub.16k_tp": "7029.675",
+    "pub.16k_tp_floor": "6959.378",
+    "pub.16k_ttft": "27197.135",
+    "pub.16k_ttft_ceil": "27469.1",
+    "pub.4k_tp": "5089.645",
+    "pub.4k_tp_floor": "5038.75",
+    "pub.4k_ttft": "3199.435",
+    "pub.4k_ttft_ceil": "3231.4",
+    "pub.over_ms": "40",
+    "pub.over_pct": "+0.15",
+    "pub.score_floor": "+1",
+    "pub.tp_floor": "0.99",
+    "pub.ts_16k_floor": "906.00",
+    "pub.ts_16k_tp": "915.15",
+    "pub.ts_16k_ttft": "599262.03",
+    "pub.ts_16k_ttft_ceil": "605254.65",
+    "pub.ts_4k_floor": "2007.73",
+    "pub.ts_4k_tp": "2028.01",
+    "pub.ts_4k_ttft": "11573.53",
+    "pub.ts_4k_ttft_ceil": "11689.27",
+    "pub.ts_gap_16k": "1.98",
+    "pub.ts_gap_4k": "14.67",
+    "pub.ts_gap_peer": "5",
+    "pub.ttft_ceil": "1.01",
+    "report.correct_range_lo": "101",
+    "report.ttft_drop_16k": "34",
+    "report.ttft_drop_16k_hi": "35",
+    "report.ttft_drop_4k": "21",
+    "report.ttft_drop_4k_hi": "30",
+    "report.ttft_range_16k": "−34",
+    "report.ttft_range_16k_hi": "35",
+    "report.ttft_range_4k": "−21",
+    "report.ttft_range_4k_hi": "30",
+    "report.two_platforms": "2",
+    "report.window_hours": "6",
+    "report.window_month": "10",
+    "scene.16k_in": "16384",
+    "scene.16k_prompts": "128",
+    "scene.4k_in": "4096",
+    "scene.4k_prompts": "256",
+    "scene.conc": "64",
+    "scene.out": "1024",
+    "stats.ab_minus_one": "−1",
+    "stats.arms": "6",
+    "stats.ci_level": "95",
+    "stats.df": "2",
+    "stats.exp024_b_run2_ms": "133.84",
+    "stats.exp024_output_base": "412.97",
+    "stats.exp024_output_opt": "437.55",
+    "stats.exp024_tp_delta": "5.95",
+    "stats.pairs": "3",
+    "stats.prev_window_base_mean": "1745.68",
+    "stats.prev_window_delta_pct": "8.6",
+    "stats.prev_window_fork_mean": "1896.45",
+    "stats.runs": "4",
+    "stats.skip_first": "1",
+    "stats.t_quantile": "0.975",
+    "stats.ttft_abs_drop": "17.86",
+    "tianshu.acc.baseline_runs": "1",
+    "tianshu.acc.fork_runs": "3"
+  },
+  "facts": {
+    "acc.max_tokens": {
+      "from": [
+        {
+          "anchor": "acc.max_tokens"
+        }
+      ],
+      "metric": "acc",
+      "platform": "none",
+      "role": "config",
+      "scene": "all"
+    },
+    "acc.official_base": {
+      "from": [
+        {
+          "anchor": "acc.official_base"
+        },
+        {
+          "anchor": "acc.official_base_frac"
+        }
+      ],
+      "metric": "acc",
+      "platform": "none",
+      "role": "criterion",
+      "scene": "all"
+    },
+    "acc.pass": {
+      "from": [
+        {
+          "anchor": "acc.pass_correct_frac"
+        },
+        {
+          "anchor": "acc.line"
+        },
+        {
+          "anchor": "acc.pass_correct"
+        }
+      ],
+      "metric": "acc",
+      "platform": "none",
+      "role": "criterion",
+      "scene": "all"
+    },
+    "acc.temperature": {
+      "from": [
+        {
+          "anchor": "acc.temperature"
+        }
+      ],
+      "metric": "acc",
+      "platform": "none",
+      "role": "config",
+      "scene": "all"
+    },
+    "acc.top_p": {
+      "from": [
+        {
+          "anchor": "acc.top_p"
+        }
+      ],
+      "metric": "acc",
+      "platform": "none",
+      "role": "config",
+      "scene": "all"
+    },
+    "blockq.bench_16k1_fl16": {
+      "from": [
+        {
+          "anchor": "blockq.bench_16k1_fl16"
+        }
+      ],
+      "metric": "mech",
+      "platform": "tianshu",
+      "role": "diag",
+      "scene": "16k"
+    },
+    "blockq.bench_16k1_fl8": {
+      "from": [
+        {
+          "anchor": "blockq.bench_16k1_fl8"
+        }
+      ],
+      "metric": "mech",
+      "platform": "tianshu",
+      "role": "diag",
+      "scene": "16k"
+    },
+    "blockq.bench_16k2_fl16": {
+      "from": [
+        {
+          "anchor": "blockq.bench_16k2_fl16"
+        }
+      ],
+      "metric": "mech",
+      "platform": "tianshu",
+      "role": "diag",
+      "scene": "16k"
+    },
+    "blockq.bench_16k2_fl8": {
+      "from": [
+        {
+          "anchor": "blockq.bench_16k2_fl8"
+        }
+      ],
+      "metric": "mech",
+      "platform": "tianshu",
+      "role": "diag",
+      "scene": "16k"
+    },
+    "blockq.bench_4k1_fl16": {
+      "from": [
+        {
+          "anchor": "blockq.bench_4k1_fl16"
+        }
+      ],
+      "metric": "mech",
+      "platform": "tianshu",
+      "role": "diag",
+      "scene": "4k"
+    },
+    "blockq.bench_4k1_fl8": {
+      "from": [
+        {
+          "anchor": "blockq.bench_4k1_fl8"
+        }
+      ],
+      "metric": "mech",
+      "platform": "tianshu",
+      "role": "diag",
+      "scene": "4k"
+    },
+    "env.metax_hw_gb": {
+      "from": [
+        {
+          "anchor": "env.hw_gb"
+        }
+      ],
+      "metric": "env",
+      "platform": "metax",
+      "role": "config",
+      "scene": "all"
+    },
+    "env.tianshu_mem": {
+      "from": [
+        {
+          "anchor": "env.ts_mem"
+        }
+      ],
+      "metric": "env",
+      "platform": "tianshu",
+      "role": "config",
+      "scene": "all"
+    },
+    "mech.block_m_to": {
+      "from": [
+        {
+          "anchor": "mech.block_m_to"
+        }
+      ],
+      "metric": "mech",
+      "platform": "tianshu",
+      "role": "config",
+      "scene": "all"
+    },
+    "mech.block_q_from": {
+      "from": [
+        {
+          "anchor": "mech.block_q_from"
+        }
+      ],
+      "metric": "mech",
+      "platform": "tianshu",
+      "role": "config",
+      "scene": "all"
+    },
+    "mech.block_q_to": {
+      "from": [
+        {
+          "anchor": "mech.block_q_to"
+        }
+      ],
+      "metric": "mech",
+      "platform": "tianshu",
+      "role": "config",
+      "scene": "all"
+    },
+    "mech.grid_fork_total": {
+      "from": [
+        {
+          "anchor": "mech.grid_fork_total"
+        }
+      ],
+      "metric": "mech",
+      "platform": "tianshu",
+      "role": "diag",
+      "scene": "16k"
+    },
+    "mech.grid_fork_x": {
+      "from": [
+        {
+          "anchor": "mech.grid_fork_x"
+        }
+      ],
+      "metric": "mech",
+      "platform": "tianshu",
+      "role": "diag",
+      "scene": "16k"
+    },
+    "mech.grid_q": {
+      "from": [
+        {
+          "anchor": "mech.grid_q"
+        }
+      ],
+      "metric": "mech",
+      "platform": "tianshu",
+      "role": "diag",
+      "scene": "16k"
+    },
+    "mech.grid_total": {
+      "from": [
+        {
+          "anchor": "mech.grid_total"
+        }
+      ],
+      "metric": "mech",
+      "platform": "tianshu",
+      "role": "diag",
+      "scene": "16k"
+    },
+    "mech.kernel_ab": {
+      "from": [
+        {
+          "anchor": "mech.kernel_ab"
+        }
+      ],
+      "metric": "mech",
+      "platform": "tianshu",
+      "role": "criterion",
+      "scene": "all"
+    },
+    "mech.layers": {
+      "from": [
+        {
+          "anchor": "mech.layers"
+        }
+      ],
+      "metric": "mech",
+      "platform": "metax",
+      "role": "diag",
+      "scene": "all"
+    },
+    "mech.probe_flip": {
+      "from": [
+        {
+          "anchor": "mech.probe_flip"
+        }
+      ],
+      "metric": "mech",
+      "platform": "metax",
+      "role": "diag",
+      "scene": "all"
+    },
+    "metax.16k.tp": {
+      "from": [
+        {
+          "path": "metax.pairs.16k_tp.delta_pct"
+        },
+        {
+          "path": "metax.pairs.16k_tp.ci_lo_pct"
+        },
+        {
+          "path": "metax.pairs.16k_tp.ci_hi_pct"
+        },
+        {
+          "path": "metax.pairs.16k_tp.per_pair_pct[*]"
+        },
+        {
+          "anchor": "stats.ci_level"
+        }
+      ],
+      "metric": "tp",
+      "platform": "metax",
+      "role": "gain",
+      "scene": "16k"
+    },
+    "metax.16k.tp.caliber": {
+      "from": [
+        {
+          "anchor": "pub.16k_tp"
+        },
+        {
+          "anchor": "pub.16k_tp_floor"
+        },
+        {
+          "anchor": "pub.tp_floor"
+        }
+      ],
+      "metric": "tp",
+      "platform": "metax",
+      "role": "caliber",
+      "scene": "16k"
+    },
+    "metax.16k.ttft": {
+      "from": [
+        {
+          "path": "metax.pairs.16k_ttft.delta_pct"
+        },
+        {
+          "path": "metax.pairs.16k_ttft.ci_lo_pct"
+        },
+        {
+          "path": "metax.pairs.16k_ttft.ci_hi_pct"
+        },
+        {
+          "path": "metax.pairs.16k_ttft.per_pair_pct[*]"
+        }
+      ],
+      "metric": "ttft",
+      "platform": "metax",
+      "role": "gain",
+      "scene": "16k"
+    },
+    "metax.16k.ttft.caliber": {
+      "from": [
+        {
+          "anchor": "pub.over_pct"
+        },
+        {
+          "anchor": "pub.over_ms"
+        }
+      ],
+      "metric": "ttft",
+      "platform": "metax",
+      "role": "caliber",
+      "scene": "16k"
+    },
+    "metax.16k.ttft_drop": {
+      "from": [
+        {
+          "path": "metax.pairs.16k_ttft.ttft_drop_pct"
+        },
+        {
+          "path": "metax.pairs.16k_ttft.ttft_drop_ci_lo_pct"
+        },
+        {
+          "path": "metax.pairs.16k_ttft.ttft_drop_ci_hi_pct"
+        },
+        {
+          "anchor": "stats.ci_level"
+        }
+      ],
+      "metric": "ttft",
+      "platform": "metax",
+      "role": "gain",
+      "scene": "16k"
+    },
+    "metax.4k.tp": {
+      "from": [
+        {
+          "path": "metax.pairs.4k_tp.delta_pct"
+        },
+        {
+          "path": "metax.pairs.4k_tp.ci_lo_pct"
+        },
+        {
+          "path": "metax.pairs.4k_tp.ci_hi_pct"
+        },
+        {
+          "path": "metax.pairs.4k_tp.per_pair_pct[*]"
+        }
+      ],
+      "metric": "tp",
+      "platform": "metax",
+      "role": "gain",
+      "scene": "4k"
+    },
+    "metax.4k.tp.caliber": {
+      "from": [
+        {
+          "anchor": "pub.4k_tp_floor"
+        },
+        {
+          "anchor": "pub.tp_floor"
+        }
+      ],
+      "metric": "tp",
+      "platform": "metax",
+      "role": "caliber",
+      "scene": "4k"
+    },
+    "metax.4k.ttft": {
+      "from": [
+        {
+          "path": "metax.pairs.4k_ttft.delta_pct"
+        },
+        {
+          "path": "metax.pairs.4k_ttft.ci_lo_pct"
+        },
+        {
+          "path": "metax.pairs.4k_ttft.ci_hi_pct"
+        },
+        {
+          "path": "metax.pairs.4k_ttft.per_pair_pct[*]"
+        },
+        {
+          "anchor": "stats.ttft_abs_drop"
+        }
+      ],
+      "metric": "ttft",
+      "platform": "metax",
+      "role": "gain",
+      "scene": "4k"
+    },
+    "metax.4k.ttft_drop": {
+      "from": [
+        {
+          "path": "metax.pairs.4k_ttft.ttft_drop_pct"
+        },
+        {
+          "path": "metax.pairs.4k_ttft.ttft_drop_ci_lo_pct"
+        },
+        {
+          "path": "metax.pairs.4k_ttft.ttft_drop_ci_hi_pct"
+        },
+        {
+          "anchor": "stats.ci_level"
+        }
+      ],
+      "metric": "ttft",
+      "platform": "metax",
+      "role": "gain",
+      "scene": "4k"
+    },
+    "metax.acc.all": {
+      "from": [
+        {
+          "fractions": [
+            "correct"
+          ],
+          "path": "metax.accuracy.1A"
+        },
+        {
+          "fractions": [
+            "correct"
+          ],
+          "path": "metax.accuracy.2B"
+        },
+        {
+          "fractions": [
+            "correct"
+          ],
+          "path": "metax.accuracy.3B"
+        },
+        {
+          "fractions": [
+            "correct"
+          ],
+          "path": "metax.accuracy.4A"
+        },
+        {
+          "fractions": [
+            "correct"
+          ],
+          "path": "metax.accuracy.5A"
+        },
+        {
+          "fractions": [
+            "correct"
+          ],
+          "path": "metax.accuracy.6B"
+        }
+      ],
+      "metric": "acc",
+      "platform": "metax",
+      "role": "precision_agg",
+      "scene": "all"
+    },
+    "metax.acc.correct_span": {
+      "from": [
+        {
+          "anchor": "metax.acc.correct_span"
+        }
+      ],
+      "metric": "acc",
+      "platform": "metax",
+      "role": "criterion",
+      "scene": "all"
+    },
+    "metax.acc.questions": {
+      "from": [
+        {
+          "anchor": "acc.questions"
+        }
+      ],
+      "metric": "acc",
+      "platform": "metax",
+      "role": "criterion",
+      "scene": "all"
+    },
+    "metax.mech.host_share": {
+      "from": [
+        {
+          "anchor": "mech.host_share"
+        }
+      ],
+      "metric": "mech",
+      "platform": "metax",
+      "role": "diag",
+      "scene": "16k"
+    },
+    "metax.mech.idle_after": {
+      "from": [
+        {
+          "anchor": "mech.idle_after"
+        }
+      ],
+      "metric": "mech",
+      "platform": "metax",
+      "role": "diag",
+      "scene": "16k"
+    },
+    "metax.mech.idle_before": {
+      "from": [
+        {
+          "anchor": "mech.idle_before"
+        }
+      ],
+      "metric": "mech",
+      "platform": "metax",
+      "role": "diag",
+      "scene": "16k"
+    },
+    "metax.mech.step_after": {
+      "from": [
+        {
+          "anchor": "mech.step_after"
+        }
+      ],
+      "metric": "mech",
+      "platform": "metax",
+      "role": "diag",
+      "scene": "16k"
+    },
+    "metax.mech.step_before": {
+      "from": [
+        {
+          "anchor": "mech.step_before"
+        }
+      ],
+      "metric": "mech",
+      "platform": "metax",
+      "role": "diag",
+      "scene": "16k"
+    },
+    "metax.mech.step_delta": {
+      "from": [
+        {
+          "anchor": "mech.step_delta"
+        }
+      ],
+      "metric": "mech",
+      "platform": "metax",
+      "role": "diag",
+      "scene": "16k"
+    },
+    "pub.score_floor": {
+      "from": [
+        {
+          "anchor": "pub.score_floor"
+        }
+      ],
+      "metric": "config",
+      "platform": "none",
+      "role": "criterion",
+      "scene": "all"
+    },
+    "pub.tolerance": {
+      "from": [
+        {
+          "anchor": "pub.tp_floor"
+        },
+        {
+          "anchor": "pub.ttft_ceil"
+        }
+      ],
+      "metric": "config",
+      "platform": "none",
+      "role": "criterion",
+      "scene": "all"
+    },
+    "pub.ts_gap_peer": {
+      "from": [
+        {
+          "anchor": "pub.ts_gap_peer"
+        }
+      ],
+      "metric": "tp",
+      "platform": "tianshu",
+      "role": "caliber",
+      "scene": "4k"
+    },
+    "report.window_info": {
+      "from": [
+        {
+          "anchor": "report.window_month"
+        },
+        {
+          "anchor": "report.window_hours"
+        }
+      ],
+      "metric": "config",
+      "platform": "tianshu",
+      "role": "config",
+      "scene": "all"
+    },
+    "scene.16k": {
+      "from": [
+        {
+          "anchor": "scene.16k_in"
+        },
+        {
+          "anchor": "scene.out"
+        },
+        {
+          "anchor": "scene.conc"
+        },
+        {
+          "anchor": "scene.16k_prompts"
+        }
+      ],
+      "metric": "config",
+      "platform": "none",
+      "role": "config",
+      "scene": "16k"
+    },
+    "scene.4k": {
+      "from": [
+        {
+          "anchor": "scene.4k_in"
+        },
+        {
+          "anchor": "scene.out"
+        },
+        {
+          "anchor": "scene.conc"
+        },
+        {
+          "anchor": "scene.4k_prompts"
+        }
+      ],
+      "metric": "config",
+      "platform": "none",
+      "role": "config",
+      "scene": "4k"
+    },
+    "stats.ab_minus_one": {
+      "from": [
+        {
+          "anchor": "stats.ab_minus_one"
+        }
+      ],
+      "metric": "config",
+      "platform": "none",
+      "role": "config",
+      "scene": "all"
+    },
+    "stats.pairs": {
+      "from": [
+        {
+          "anchor": "stats.pairs"
+        }
+      ],
+      "metric": "config",
+      "platform": "none",
+      "role": "config",
+      "scene": "all"
+    },
+    "tianshu.16k.pub_gap": {
+      "from": [
+        {
+          "anchor": "pub.ts_gap_16k"
+        }
+      ],
+      "metric": "tp",
+      "platform": "tianshu",
+      "role": "caliber",
+      "scene": "16k"
+    },
+    "tianshu.16k.tp": {
+      "from": [
+        {
+          "path": "tianshu.16k.means.delta_pct"
+        },
+        {
+          "path": "tianshu.16k.means.base_mean"
+        },
+        {
+          "path": "tianshu.16k.means.fork_mean"
+        },
+        {
+          "path": "tianshu.16k.means.per_round_pct[*]"
+        }
+      ],
+      "metric": "tp",
+      "platform": "tianshu",
+      "role": "gain",
+      "scene": "16k"
+    },
+    "tianshu.16k.ttft": {
+      "from": [
+        {
+          "anchor": "report.ttft_range_16k"
+        },
+        {
+          "anchor": "report.ttft_range_16k_hi"
+        },
+        {
+          "anchor": "report.ttft_drop_16k"
+        },
+        {
+          "anchor": "report.ttft_drop_16k_hi"
+        }
+      ],
+      "metric": "ttft",
+      "platform": "tianshu",
+      "role": "gain",
+      "scene": "16k"
+    },
+    "tianshu.16k.windows": {
+      "from": [
+        {
+          "path": "tianshu.16k.windows[*].base.tp"
+        },
+        {
+          "path": "tianshu.16k.windows[*].fork.tp"
+        }
+      ],
+      "metric": "tp",
+      "platform": "tianshu",
+      "role": "gain",
+      "scene": "16k"
+    },
+    "tianshu.4k.caliber": {
+      "from": [
+        {
+          "path": "tianshu.4k.means.base_mean"
+        },
+        {
+          "anchor": "pub.ts_4k_tp"
+        },
+        {
+          "anchor": "pub.ts_gap_4k"
+        }
+      ],
+      "metric": "tp",
+      "platform": "tianshu",
+      "role": "caliber",
+      "scene": "4k"
+    },
+    "tianshu.4k.expected_tp": {
+      "from": [
+        {
+          "path": "tianshu.pub_compare.4k.expected_tp"
+        },
+        {
+          "anchor": "pub.ts_4k_tp"
+        }
+      ],
+      "metric": "tp",
+      "platform": "tianshu",
+      "role": "caliber",
+      "scene": "4k"
+    },
+    "tianshu.4k.pub_gap": {
+      "from": [
+        {
+          "path": "tianshu.pub_compare.4k.opt_vs_pub_pct"
+        },
+        {
+          "anchor": "pub.tp_floor"
+        }
+      ],
+      "metric": "tp",
+      "platform": "tianshu",
+      "role": "caliber",
+      "scene": "4k"
+    },
+    "tianshu.4k.rounds": {
+      "from": [
+        {
+          "path": "tianshu.4k.rounds[*].base.tp"
+        },
+        {
+          "path": "tianshu.4k.rounds[*].fork.tp"
+        }
+      ],
+      "metric": "tp",
+      "platform": "tianshu",
+      "role": "gain",
+      "scene": "4k"
+    },
+    "tianshu.4k.tp": {
+      "from": [
+        {
+          "path": "tianshu.4k.means.delta_pct"
+        },
+        {
+          "path": "tianshu.4k.means.base_mean"
+        },
+        {
+          "path": "tianshu.4k.means.fork_mean"
+        },
+        {
+          "path": "tianshu.4k.means.per_round_pct[*]"
+        },
+        {
+          "path": "tianshu.4k.means.delta_pct_arith_mean"
+        },
+        {
+          "anchor": "stats.ab_minus_one"
+        }
+      ],
+      "metric": "tp",
+      "platform": "tianshu",
+      "role": "gain",
+      "scene": "4k"
+    },
+    "tianshu.4k.ttft": {
+      "from": [
+        {
+          "anchor": "report.ttft_range_4k"
+        },
+        {
+          "anchor": "report.ttft_range_4k_hi"
+        },
+        {
+          "anchor": "report.ttft_drop_4k"
+        },
+        {
+          "anchor": "report.ttft_drop_4k_hi"
+        }
+      ],
+      "metric": "ttft",
+      "platform": "tianshu",
+      "role": "gain",
+      "scene": "4k"
+    },
+    "tianshu.acc.all.requests": {
+      "from": [
+        {
+          "fractions": [
+            "succeeded",
+            "errored"
+          ],
+          "path": "tianshu.accuracy.baseline_2026-10-13"
+        },
+        {
+          "fractions": [
+            "succeeded",
+            "errored"
+          ],
+          "path": "tianshu.accuracy.fork_2026-10-21"
+        },
+        {
+          "fractions": [
+            "succeeded",
+            "errored"
+          ],
+          "path": "tianshu.accuracy.fork_2026-10-22"
+        },
+        {
+          "fractions": [
+            "succeeded",
+            "errored"
+          ],
+          "path": "tianshu.accuracy.fork_2026-10-23"
+        }
+      ],
+      "metric": "acc",
+      "platform": "tianshu",
+      "role": "precision_agg",
+      "scene": "all"
+    },
+    "tianshu.acc.baseline_2026-10-13": {
+      "from": [
+        {
+          "fractions": [
+            "correct"
+          ],
+          "path": "tianshu.accuracy.baseline_2026-10-13"
+        },
+        {
+          "anchor": "tianshu.acc.baseline_runs"
+        }
+      ],
+      "identity": [
+        "2026-10-13",
+        "10-13",
+        "exp022"
+      ],
+      "metric": "acc",
+      "platform": "tianshu",
+      "role": "precision",
+      "scene": "all"
+    },
+    "tianshu.acc.fork_2026-10-21": {
+      "from": [
+        {
+          "fractions": [
+            "correct"
+          ],
+          "path": "tianshu.accuracy.fork_2026-10-21"
+        }
+      ],
+      "identity": [
+        "2026-10-21",
+        "10-21"
+      ],
+      "metric": "acc",
+      "platform": "tianshu",
+      "role": "precision",
+      "scene": "all"
+    },
+    "tianshu.acc.fork_2026-10-22": {
+      "from": [
+        {
+          "fractions": [
+            "correct"
+          ],
+          "path": "tianshu.accuracy.fork_2026-10-22"
+        }
+      ],
+      "identity": [
+        "2026-10-22",
+        "10-22"
+      ],
+      "metric": "acc",
+      "platform": "tianshu",
+      "role": "precision",
+      "scene": "all"
+    },
+    "tianshu.acc.fork_2026-10-22_23": {
+      "from": [
+        {
+          "fractions": [
+            "correct"
+          ],
+          "path": "tianshu.accuracy.fork_2026-10-22"
+        },
+        {
+          "fractions": [
+            "correct"
+          ],
+          "path": "tianshu.accuracy.fork_2026-10-23"
+        }
+      ],
+      "identity": [
+        "2026-10-22",
+        "10-22",
+        "2026-10-23",
+        "10-23"
+      ],
+      "metric": "acc",
+      "platform": "tianshu",
+      "role": "precision",
+      "scene": "all"
+    },
+    "tianshu.acc.fork_2026-10-22_23.requests": {
+      "from": [
+        {
+          "fractions": [
+            "succeeded",
+            "errored"
+          ],
+          "path": "tianshu.accuracy.fork_2026-10-22"
+        },
+        {
+          "fractions": [
+            "succeeded",
+            "errored"
+          ],
+          "path": "tianshu.accuracy.fork_2026-10-23"
+        }
+      ],
+      "metric": "acc",
+      "platform": "tianshu",
+      "role": "precision_agg",
+      "scene": "all"
+    },
+    "tianshu.acc.fork_2026-10-23": {
+      "from": [
+        {
+          "fractions": [
+            "correct"
+          ],
+          "path": "tianshu.accuracy.fork_2026-10-23"
+        }
+      ],
+      "identity": [
+        "2026-10-23",
+        "10-23"
+      ],
+      "metric": "acc",
+      "platform": "tianshu",
+      "role": "precision",
+      "scene": "all"
+    },
+    "tianshu.acc.fork_all": {
+      "from": [
+        {
+          "fractions": [
+            "correct"
+          ],
+          "path": "tianshu.accuracy.fork_2026-10-21"
+        },
+        {
+          "fractions": [
+            "correct"
+          ],
+          "path": "tianshu.accuracy.fork_2026-10-22"
+        },
+        {
+          "fractions": [
+            "correct"
+          ],
+          "path": "tianshu.accuracy.fork_2026-10-23"
+        }
+      ],
+      "metric": "acc",
+      "platform": "tianshu",
+      "role": "precision_agg",
+      "scene": "all"
+    },
+    "tianshu.acc.fork_runs": {
+      "from": [
+        {
+          "anchor": "tianshu.acc.fork_runs"
+        }
+      ],
+      "metric": "acc",
+      "platform": "tianshu",
+      "role": "config",
+      "scene": "all"
+    }
+  },
+  "metax": {
+    "accuracy": {
+      "1A": {
+        "correct": 102,
+        "errored": 0,
+        "num": 105,
+        "path": "exp111/arm-1A/eval/20261014_000439/reports/minicpm/math_500.json",
+        "score": 0.9714,
+        "succeeded": 105
+      },
+      "2B": {
+        "correct": 102,
+        "errored": 0,
+        "num": 105,
+        "path": "exp111/arm-2B/eval/20261014_011053/reports/minicpm/math_500.json",
+        "score": 0.9714,
+        "succeeded": 105
+      },
+      "3B": {
+        "correct": 103,
+        "errored": 0,
+        "num": 105,
+        "path": "exp111/arm-3B/eval/20261014_021257/reports/minicpm/math_500.json",
+        "score": 0.981,
+        "succeeded": 105
+      },
+      "4A": {
+        "correct": 102,
+        "errored": 0,
+        "num": 105,
+        "path": "exp111/arm-4A/eval/20261014_032020/reports/minicpm/math_500.json",
+        "score": 0.9714,
+        "succeeded": 105
+      },
+      "5A": {
+        "correct": 103,
+        "errored": 0,
+        "num": 105,
+        "path": "exp111/arm-5A/eval/20261014_042558/reports/minicpm/math_500.json",
+        "score": 0.981,
+        "succeeded": 105
+      },
+      "6B": {
+        "correct": 103,
+        "errored": 0,
+        "num": 105,
+        "path": "exp111/arm-6B/eval/20261014_053005/reports/minicpm/math_500.json",
+        "score": 0.981,
+        "succeeded": 105
+      }
+    },
+    "arm_order": [
+      "1A",
+      "2B",
+      "3B",
+      "4A",
+      "5A",
+      "6B"
+    ],
+    "pairs": {
+      "16k_tp": {
+        "ci_hi_pct": 6.510950212073133,
+        "ci_lo_pct": 5.401817249367992,
+        "delta_pct": 5.954932444457088,
+        "diffs_log": [
+          0.05937761938179017,
+          0.05871204546884606,
+          0.05544129144071861
+        ],
+        "per_pair_pct": [
+          6.117588567167043,
+          6.0469829677412,
+          5.700695989503113
+        ],
+        "proved": true
+      },
+      "16k_ttft": {
+        "ci_hi_pct": 11.267583625666736,
+        "ci_lo_pct": 9.358931204287437,
+        "delta_pct": 10.30912937280662,
+        "diffs_log": [
+          0.10064557712696101,
+          0.09955962349055776,
+          0.09414431561856075
+        ],
+        "per_pair_pct": [
+          10.588462149225286,
+          10.468433391238975,
+          9.871829668683274
+        ],
+        "proved": true,
+        "ttft_drop_ci_hi_pct": 10.126564501997127,
+        "ttft_drop_ci_lo_pct": 8.557994396273427,
+        "ttft_drop_pct": 9.34567195972088
+      },
+      "4k_tp": {
+        "ci_hi_pct": 13.379273168664534,
+        "ci_lo_pct": -6.192911878660662,
+        "delta_pct": 3.129915491414609,
+        "diffs_log": [
+          0.07397399797704401,
+          0.016860404571753914,
+          0.001623566157469528
+        ],
+        "per_pair_pct": [
+          7.67788067049584,
+          1.7003343398417359,
+          0.1624884854570796
+        ],
+        "proved": false
+      },
+      "4k_ttft": {
+        "ci_hi_pct": 25.784857436486153,
+        "ci_lo_pct": 17.82417946260135,
+        "delta_pct": 21.739466140912043,
+        "diffs_log": [
+          0.21122617273980204,
+          0.1933547541329653,
+          0.18555822861217863
+        ],
+        "per_pair_pct": [
+          23.519169015995555,
+          21.331314503289867,
+          20.389029859553865
+        ],
+        "proved": true,
+        "ttft_drop_ci_hi_pct": 20.499174512723815,
+        "ttft_drop_ci_lo_pct": 15.127777289770084,
+        "ttft_drop_pct": 17.857369372516274
+      }
+    },
+    "perf": {
+      "1A": {
+        "16k": {
+          "tp": 6999.49,
+          "ttft": 27299.16
+        },
+        "4k": {
+          "tp": 4947.98,
+          "ttft": 3277.26
+        },
+        "csv": "exp111/arm-1A/benchmark_results/summary_20261013_231323.csv"
+      },
+      "2B": {
+        "16k": {
+          "tp": 7427.69,
+          "ttft": 24685.36
+        },
+        "4k": {
+          "tp": 5327.88,
+          "ttft": 2653.24
+        },
+        "csv": "exp111/arm-2B/benchmark_results/summary_20261014_002319.csv"
+      },
+      "3B": {
+        "16k": {
+          "tp": 7388.06,
+          "ttft": 24902.58
+        },
+        "4k": {
+          "tp": 5149.81,
+          "ttft": 2694.63
+        },
+        "csv": "exp111/arm-3B/benchmark_results/summary_20261014_012643.csv"
+      },
+      "4A": {
+        "16k": {
+          "tp": 6966.78,
+          "ttft": 27509.49
+        },
+        "4k": {
+          "tp": 5063.71,
+          "ttft": 3269.43
+        },
+        "csv": "exp111/arm-4A/benchmark_results/summary_20261014_023226.csv"
+      },
+      "5A": {
+        "16k": {
+          "tp": 7011.6,
+          "ttft": 27243.72
+        },
+        "4k": {
+          "tp": 5058.82,
+          "ttft": 3264.18
+        },
+        "csv": "exp111/arm-5A/benchmark_results/summary_20261014_033758.csv"
+      },
+      "6B": {
+        "16k": {
+          "tp": 7411.31,
+          "ttft": 24795.91
+        },
+        "4k": {
+          "tp": 5067.04,
+          "ttft": 2711.36
+        },
+        "csv": "exp111/arm-6B/benchmark_results/summary_20261014_044341.csv"
+      }
+    },
+    "pub_compare": {
+      "16k": {
+        "arm_base_mean": 6992.623333333333,
+        "arm_opt_mean": 7409.02,
+        "base_vs_pub_pct": -0.5270751018598641,
+        "expected_tp": 7448.287397314889,
+        "opt_pass_floor": true,
+        "opt_vs_pub_pct": 5.396337668526652,
+        "relative_pct": 5.954932444457088
+      },
+      "4k": {
+        "arm_base_mean": 5023.503333333333,
+        "arm_opt_mean": 5181.576666666667,
+        "base_vs_pub_pct": -1.2995339884543489,
+        "expected_tp": 5248.94658731301,
+        "opt_pass_floor": true,
+        "opt_vs_pub_pct": 1.806249093338863,
+        "relative_pct": 3.129915491414609
+      }
+    }
+  },
+  "tianshu": {
+    "16k": {
+      "means": {
+        "base_mean": 897.0266666666666,
+        "delta_pct": 46.38509446021673,
+        "delta_pct_arith_mean": 46.39119487905311,
+        "fork_mean": 1313.1133333333335,
+        "per_round_pct": [
+          45.58419526076727,
+          45.20421384710722,
+          48.38517552928485
+        ],
+        "ttft_drop_per_round_pct": [
+          35.04407817034959,
+          34.31813946380945,
+          35.2771613728107
+        ],
+        "ttft_per_round_pct": [
+          -35.04407817034959,
+          -34.31813946380945,
+          -35.2771613728107
+        ]
+      },
+      "windows": [
+        {
+          "base": {
+            "tp": 913.65,
+            "ttft": 601218.24
+          },
+          "failed": 0,
+          "fork": {
+            "tp": 1330.13,
+            "ttft": 390526.85
+          },
+          "fork_failed": 0,
+          "fork_requests": 128,
+          "requests": 128,
+          "win": "2026-10-21"
+        },
+        {
+          "base": {
+            "tp": 887.55,
+            "ttft": 612526.65
+          },
+          "failed": 0,
+          "fork": {
+            "tp": 1288.76,
+            "ttft": 402318.9
+          },
+          "fork_failed": 0,
+          "fork_requests": 128,
+          "requests": 128,
+          "win": "2026-10-22"
+        },
+        {
+          "base": {
+            "tp": 889.88,
+            "ttft": 607618.22
+          },
+          "failed": 0,
+          "fork": {
+            "tp": 1320.45,
+            "ttft": 393267.76
+          },
+          "fork_failed": 0,
+          "fork_requests": 128,
+          "requests": 128,
+          "win": "2026-10-23"
+        }
+      ]
+    },
+    "4k": {
+      "means": {
+        "base_mean": 1730.5225,
+        "delta_pct": 8.325953577604462,
+        "delta_pct_arith_mean": 8.35702167532666,
+        "fork_mean": 1874.605,
+        "per_round_pct": [
+          12.389143641907774,
+          5.000253819990852,
+          8.689785773464331,
+          7.348903465943679
+        ],
+        "ttft_drop_per_round_pct": [
+          21.05583867096794,
+          25.68315410704557,
+          30.0437282933112,
+          27.54211169655202
+        ],
+        "ttft_per_round_pct": [
+          -21.05583867096794,
+          -25.68315410704557,
+          -30.0437282933112,
+          -27.54211169655202
+        ]
+      },
+      "rounds": [
+        {
+          "base": {
+            "tp": 1718.44,
+            "ttft": 12833.4
+          },
+          "failed": 0,
+          "fork": {
+            "tp": 1931.34,
+            "ttft": 10131.22
+          },
+          "fork_failed": 0,
+          "fork_requests": 256,
+          "requests": 256,
+          "round": "r1-1021"
+        },
+        {
+          "base": {
+            "tp": 1772.91,
+            "ttft": 13545.26
+          },
+          "failed": 0,
+          "fork": {
+            "tp": 1861.56,
+            "ttft": 10066.41
+          },
+          "fork_failed": 0,
+          "fork_requests": 256,
+          "requests": 256,
+          "round": "r2-1021"
+        },
+        {
+          "base": {
+            "tp": 1689.8,
+            "ttft": 11669.79
+          },
+          "failed": 0,
+          "fork": {
+            "tp": 1836.64,
+            "ttft": 8163.75
+          },
+          "fork_failed": 0,
+          "fork_requests": 256,
+          "requests": 256,
+          "round": "2026-10-22"
+        },
+        {
+          "base": {
+            "tp": 1740.94,
+            "ttft": 11486.12
+          },
+          "failed": 0,
+          "fork": {
+            "tp": 1868.88,
+            "ttft": 8322.6
+          },
+          "fork_failed": 0,
+          "fork_requests": 256,
+          "requests": 256,
+          "round": "2026-10-23"
+        }
+      ]
+    },
+    "accuracy": {
+      "baseline_2026-10-13": {
+        "correct": 102,
+        "errored": 0,
+        "num": 105,
+        "score": 0.9714,
+        "succeeded": 105
+      },
+      "fork_2026-10-21": {
+        "correct": 101,
+        "errored": 0,
+        "num": 105,
+        "score": 0.9619,
+        "succeeded": 105
+      },
+      "fork_2026-10-22": {
+        "correct": 102,
+        "errored": 0,
+        "num": 105,
+        "score": 0.9714,
+        "succeeded": 105
+      },
+      "fork_2026-10-23": {
+        "correct": 102,
+        "errored": 0,
+        "num": 105,
+        "score": 0.9714,
+        "succeeded": 105
+      }
+    },
+    "bench": {
+      "16k|2026-10-21|base": {
+        "failed": 0,
+        "requests": 128,
+        "source": "exp035",
+        "tp": 913.65,
+        "ttft": 601218.24
+      },
+      "16k|2026-10-21|fork": {
+        "failed": 0,
+        "requests": 128,
+        "source": "exp035",
+        "tp": 1330.13,
+        "ttft": 390526.85
+      },
+      "16k|2026-10-22|base": {
+        "failed": 0,
+        "requests": 128,
+        "source": "exp033",
+        "tp": 887.55,
+        "ttft": 612526.65
+      },
+      "16k|2026-10-22|fork": {
+        "failed": 0,
+        "requests": 128,
+        "source": "exp033",
+        "tp": 1288.76,
+        "ttft": 402318.9
+      },
+      "16k|2026-10-23|base": {
+        "failed": 0,
+        "requests": 128,
+        "source": "exp034",
+        "tp": 889.88,
+        "ttft": 607618.22
+      },
+      "16k|2026-10-23|fork": {
+        "failed": 0,
+        "requests": 128,
+        "source": "exp034",
+        "tp": 1320.45,
+        "ttft": 393267.76
+      },
+      "16k|w5-1031|base": {
+        "failed": 0,
+        "requests": 128,
+        "source": "exp038",
+        "tp": 891.42,
+        "ttft": 607545.26
+      },
+      "16k|w5-1031|fork": {
+        "failed": 0,
+        "requests": 128,
+        "source": "exp038",
+        "tp": 1320.45,
+        "ttft": 393329.96
+      },
+      "16k|w6-1031|base": {
+        "failed": 0,
+        "requests": 128,
+        "source": "exp038",
+        "tp": 891.1,
+        "ttft": 608163.06
+      },
+      "16k|w6-1031|fork": {
+        "failed": 0,
+        "requests": 128,
+        "source": "exp038",
+        "tp": 1318.66,
+        "ttft": 393274.98
+      },
+      "4k|2026-10-22|base": {
+        "failed": 0,
+        "requests": 256,
+        "source": "exp033",
+        "tp": 1689.8,
+        "ttft": 11669.79
+      },
+      "4k|2026-10-22|fork": {
+        "failed": 0,
+        "requests": 256,
+        "source": "exp033",
+        "tp": 1836.64,
+        "ttft": 8163.75
+      },
+      "4k|2026-10-23|base": {
+        "failed": 0,
+        "requests": 256,
+        "source": "exp034",
+        "tp": 1740.94,
+        "ttft": 11486.12
+      },
+      "4k|2026-10-23|fork": {
+        "failed": 0,
+        "requests": 256,
+        "source": "exp034",
+        "tp": 1868.88,
+        "ttft": 8322.6
+      },
+      "4k|r1-1021|base": {
+        "failed": 0,
+        "requests": 256,
+        "source": "exp035",
+        "tp": 1718.44,
+        "ttft": 12833.4
+      },
+      "4k|r1-1021|fork": {
+        "failed": 0,
+        "requests": 256,
+        "source": "exp035",
+        "tp": 1931.34,
+        "ttft": 10131.22
+      },
+      "4k|r2-1021|base": {
+        "failed": 0,
+        "requests": 256,
+        "source": "exp035",
+        "tp": 1772.91,
+        "ttft": 13545.26
+      },
+      "4k|r2-1021|fork": {
+        "failed": 0,
+        "requests": 256,
+        "source": "exp035",
+        "tp": 1861.56,
+        "ttft": 10066.41
+      },
+      "4k|w5-1031|base": {
+        "failed": 0,
+        "requests": 256,
+        "source": "exp038",
+        "tp": 1792.18,
+        "ttft": 11913.7
+      },
+      "4k|w5-1031|fork": {
+        "failed": 0,
+        "requests": 256,
+        "source": "exp038",
+        "tp": 1895.32,
+        "ttft": 8270.35
+      }
+    },
+    "ext": {
+      "16k": {
+        "means": {
+          "base_mean": 891.26,
+          "delta_pct": 48.05500078540494,
+          "delta_pct_arith_mean": 48.054987529451374,
+          "fork_mean": 1319.555,
+          "per_round_pct": [
+            48.12882816180925,
+            47.981146897093495
+          ],
+          "ttft_drop_per_round_pct": [
+            35.25915089848615,
+            35.33395796844354
+          ],
+          "ttft_per_round_pct": [
+            -35.25915089848615,
+            -35.33395796844354
+          ]
+        },
+        "windows": [
+          {
+            "base": {
+              "tp": 891.42,
+              "ttft": 607545.26
+            },
+            "failed": 0,
+            "fork": {
+              "tp": 1320.45,
+              "ttft": 393329.96
+            },
+            "fork_failed": 0,
+            "fork_requests": 128,
+            "requests": 128,
+            "win": "w5-1031"
+          },
+          {
+            "base": {
+              "tp": 891.1,
+              "ttft": 608163.06
+            },
+            "failed": 0,
+            "fork": {
+              "tp": 1318.66,
+              "ttft": 393274.98
+            },
+            "fork_failed": 0,
+            "fork_requests": 128,
+            "requests": 128,
+            "win": "w6-1031"
+          }
+        ]
+      },
+      "4k": {
+        "means": {
+          "base_mean": 1792.18,
+          "delta_pct": 5.755002287716637,
+          "delta_pct_arith_mean": 5.755002287716637,
+          "fork_mean": 1895.32,
+          "per_round_pct": [
+            5.755002287716637
+          ],
+          "ttft_drop_per_round_pct": [
+            30.581179650318546
+          ],
+          "ttft_per_round_pct": [
+            -30.581179650318546
+          ]
+        },
+        "rounds": [
+          {
+            "base": {
+              "tp": 1792.18,
+              "ttft": 11913.7
+            },
+            "failed": 0,
+            "fork": {
+              "tp": 1895.32,
+              "ttft": 8270.35
+            },
+            "fork_failed": 0,
+            "fork_requests": 256,
+            "requests": 256,
+            "win": "w5-1031"
+          }
+        ]
+      },
+      "accuracy": {
+        "fork_2026-10-31": {
+          "correct": 102,
+          "errored": 0,
+          "num": 105,
+          "score": 0.9714,
+          "succeeded": 105
+        }
+      },
+      "combined": {
+        "16k_means": {
+          "base_mean": 894.72,
+          "delta_pct": 47.050473891273256,
+          "delta_pct_arith_mean": 47.05671193921241,
+          "fork_mean": 1315.69,
+          "per_round_pct": [
+            45.58419526076727,
+            45.20421384710722,
+            48.38517552928485,
+            48.12882816180925,
+            47.981146897093495
+          ],
+          "ttft_drop_per_round_pct": [
+            35.04407817034959,
+            34.31813946380945,
+            35.2771613728107,
+            35.25915089848615,
+            35.33395796844354
+          ],
+          "ttft_per_round_pct": [
+            -35.04407817034959,
+            -34.31813946380945,
+            -35.2771613728107,
+            -35.25915089848615,
+            -35.33395796844354
+          ]
+        },
+        "16k_windows": [
+          "2026-10-21",
+          "2026-10-22",
+          "2026-10-23",
+          "w5-1031",
+          "w6-1031"
+        ],
+        "4k_means": {
+          "base_mean": 1742.854,
+          "delta_pct": 7.7972107818555125,
+          "delta_pct_arith_mean": 7.836617797804655,
+          "fork_mean": 1878.748,
+          "per_round_pct": [
+            12.389143641907774,
+            5.000253819990852,
+            8.689785773464331,
+            7.348903465943679,
+            5.755002287716637
+          ],
+          "ttft_drop_per_round_pct": [
+            21.05583867096794,
+            25.68315410704557,
+            30.0437282933112,
+            27.54211169655202,
+            30.581179650318546
+          ],
+          "ttft_per_round_pct": [
+            -21.05583867096794,
+            -25.68315410704557,
+            -30.0437282933112,
+            -27.54211169655202,
+            -30.581179650318546
+          ]
+        },
+        "4k_rounds": [
+          "r1-1021",
+          "r2-1021",
+          "2026-10-22",
+          "2026-10-23",
+          "w5-1031"
+        ]
+      }
+    },
+    "pub_compare": {
+      "16k": {
+        "arm_base_mean": 897.0266666666666,
+        "arm_opt_mean": 1313.1133333333335,
+        "base_vs_pub_pct": -1.9803675171647606,
+        "expected_tp": 1339.6431919526733,
+        "opt_pass_floor": true,
+        "opt_vs_pub_pct": 43.486131599555655,
+        "relative_pct": 46.38509446021673
+      },
+      "4k": {
+        "arm_base_mean": 1730.5225,
+        "arm_opt_mean": 1874.605,
+        "base_vs_pub_pct": -14.668936543705403,
+        "expected_tp": 2196.8611711491762,
+        "opt_pass_floor": false,
+        "opt_vs_pub_pct": -7.564311813058122,
+        "relative_pct": 8.325953577604462
+      }
+    }
+  },
+  "sources": {
+    "exp022_acc": {
+      "extract": "天数基线精度（10-13 接入窗，官方命令含 timeout 3600/max_tokens 32768）",
+      "path": "docs/experiments/exp022-iluvatar-first-session/evidence/evalscope-report/math_500.json",
+      "sha256": "40775881ce3a0b6e6023dbee81ad1ac548e1123ea19ef1f76a28398fab88d623"
+    },
+    "exp025_analyze": {
+      "extract": "配对统计独立对照（A5）",
+      "path": "docs/experiments/exp025-metax-acceptance-ab/analyze-accept.py",
+      "sha256": "14cef60151e8aea90866f423ec26430486cfbeec50d2164b7f94cc890adf933b"
+    },
+    "exp025_measurements": {
+      "extract": "互证通道（A3），不作为数据层来源",
+      "path": "docs/experiments/exp025-metax-acceptance-ab/measurements.json",
+      "sha256": "866ddc818998f48c004a34c5161e992c10970d7de0aba37c745ed097bbf893b5"
+    },
+    "exp025_tgz": {
+      "expected_sha256": "cb046033e388fb0a4c30beec765c200faec05d37e152d30e95b78b2396b9fbdc",
+      "extract": "6×summary CSV（Total tok/s、Mean TTFT）+ 6×eval math_500.json",
+      "path": "docs/experiments/exp025-metax-acceptance-ab/exp111-artifacts.tgz",
+      "sha256": "cb046033e388fb0a4c30beec765c200faec05d37e152d30e95b78b2396b9fbdc"
+    },
+    "exp033_tgz": {
+      "expected_sha256": "6dc763ac18fb6bf94a6912398afbc5313307bc217560b41473e543e7f806079e",
+      "extract": "10-22 窗 4 bench log + fork eval（未设 timeout/max_tokens）",
+      "path": "docs/experiments/exp033-tianshu-night-20261022/artifacts/attn189_evidence_20261022.tar.gz",
+      "sha256": "6dc763ac18fb6bf94a6912398afbc5313307bc217560b41473e543e7f806079e"
+    },
+    "exp034_tgz": {
+      "expected_sha256": "0a8ff562250874dde52a2888a744b4b06d227dd3d4c225f81ab43598e616959a",
+      "extract": "10-23 窗 4 bench log + fork eval（未设 timeout/max_tokens）",
+      "path": "docs/experiments/exp034-tianshu-night-20261023/artifacts/attn189_evidence_20261023.tar.gz",
+      "sha256": "0a8ff562250874dde52a2888a744b4b06d227dd3d4c225f81ab43598e616959a"
+    },
+    "exp035_sums": {
+      "extract": "10-21 首窗散件逐件校验（A2）；bench 6 件 + fork eval（设 timeout 3600/max_tokens 32768）",
+      "path": "docs/experiments/exp035-tianshu-w1-20261021/artifacts/SHA256SUMS"
+    },
+    "exp038_sums": {
+      "extract": "10-31 五/六窗散件逐件校验（A2b）；bench 6 件 + fork eval（服务端默认组）→ tianshu.ext",
+      "path": "docs/experiments/exp038-tianshu-w5w6-20261031/artifacts/SHA256SUMS"
+    }
+  }
+}

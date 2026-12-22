@@ -1,0 +1,22 @@
+MiniCPM Inference Lab
+Copyright 2026 Joe-rq
+Licensed under the Apache License, Version 2.0. See the LICENSE file.
+
+Third-party notices
+-------------------
+This repository contains patches and derived source files based on:
+
+  * vllm-plugin-FL, https://github.com/flagos-ai/vllm-plugin-FL
+    branch flagos-2026-s2, commit 13eb9be69ecc5b5ca4f79c44e9ee40081eaa1bf0,
+    Apache License 2.0, Copyright (c) 2025 BAAI.
+
+  * vLLM, https://github.com/vllm-project/vllm, version 0.24.0,
+    Apache License 2.0, "Copyright contributors to the vLLM project".
+
+The files under patches/ are unified diffs against vllm-plugin-FL and two new
+files that fork the vLLM unified_attention host function. Original copyright
+and license headers are retained. FlagGems (https://github.com/flagos-ai/FlagGems)
+was used unmodified and is not included.
+
+MiniCPM5-2B is released by OpenBMB. Model weights and evaluation datasets are
+not included in this repository.

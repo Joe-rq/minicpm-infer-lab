@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "event": "FlagOS 开放计算全球挑战赛 S2 · 赛道二",
+  "source": {
+    "race_id": "539vlt2p",
+    "race_title": "赛道二：MiniCPM 模型推理吞吐性能优化",
+    "urls": [
+      "https://flagos.io/flagos/api/v1/races/539vlt2p/track2-leaderboard?page=1&page_size=100",
+      "https://flagos.io/flagos/api/v1/races/539vlt2p/track2-leaderboard?page=2&page_size=100"
+    ],
+    "fetched_at": "2026-12-03T14:40:49+08:00",
+    "http_status": [
+      200,
+      200
+    ],
+    "published": true,
+    "published_at": "2026-12-03T12:09:03",
+    "pagination": {
+      "page": 1,
+      "page_size": 100,
+      "total": 146,
+      "total_page": 2
+    }
+  },
+  "result": {
+    "rank": 96,
+    "teams": 146,
+    "total_score": 63.05,
+    "award": "无",
+    "tianshu_performance_score": 39.753,
+    "metax_performance_score": 3.185,
+    "innovation_score": 20.12
+  },
+  "ranks_by_sorting": {
+    "tianshu": [
+      93,
+      146
+    ],
+    "metax": [
+      79,
+      146
+    ],
+    "innovation": [
+      25,
+      144
+    ]
+  },
+  "median_total_score": 107.575,
+  "feedback_verbatim": "天数最后有效复验（+56.79%）。沐曦报告的数据<10%（+4.55%）。 沐曦复验均值 +4.56%。计分用报告 4K / 16K +3.15% / +5.95%，均值 +4.55%。",
+  "notes": "feedback_verbatim 是组委会反馈原文。ranks_by_sorting 是按各分项分数降序重算的 [名次, 本项有分数的队伍数]；innovation 一项有两支队伍没有分数。"
+}

@@ -1,0 +1,673 @@
+{
+  "schema_version": 1,
+  "note": "report/figures/ 里每张数据图的取值摘要：digest 是取值的摘要，points 是图上各点的取值及其在 report/data/report-data.json 里的路径。",
+  "source": "report-data.json",
+  "figures": {
+    "perf-throughput.png": {
+      "digest": "59fe11ee1a41cf6db5af3b813bbb47331eb59f7c9c8c56e0103d65e6aff022d5",
+      "points": [
+        {
+          "path": "metax.perf.1A.4k.tp",
+          "value": 4947.98,
+          "label": "4,948",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.2B.4k.tp",
+          "value": 5327.88,
+          "label": "5,328",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.3B.4k.tp",
+          "value": 5149.81,
+          "label": "5,150",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.4A.4k.tp",
+          "value": 5063.71,
+          "label": "5,064",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.5A.4k.tp",
+          "value": 5058.82,
+          "label": "5,059",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.6B.4k.tp",
+          "value": 5067.04,
+          "label": "5,067",
+          "table": "metax-arms"
+        },
+        {
+          "path": "anchors.pub.4k_tp_floor",
+          "value": 5038.75,
+          "label": "×0.99 = 5038.75",
+          "table": "pub-lines"
+        },
+        {
+          "path": "metax.perf.1A.16k.tp",
+          "value": 6999.49,
+          "label": "6,999",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.2B.16k.tp",
+          "value": 7427.69,
+          "label": "7,428",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.3B.16k.tp",
+          "value": 7388.06,
+          "label": "7,388",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.4A.16k.tp",
+          "value": 6966.78,
+          "label": "6,967",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.5A.16k.tp",
+          "value": 7011.6,
+          "label": "7,012",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.6B.16k.tp",
+          "value": 7411.31,
+          "label": "7,411",
+          "table": "metax-arms"
+        },
+        {
+          "path": "anchors.pub.16k_tp_floor",
+          "value": 6959.378,
+          "label": "×0.99 = 6959.378",
+          "table": "pub-lines"
+        }
+      ],
+      "payload_sha256": "883365316269d2afd1725d8e2cce27f259a86b7cb4f73f2f604f52e2cdf1a8f4"
+    },
+    "perf-ttft.png": {
+      "digest": "1a46a786751f4743729ddb8e29f5f62be05349edadc2e5d30d1c1e76bbb3445e",
+      "points": [
+        {
+          "path": "metax.perf.1A.4k.ttft",
+          "value": 3277.26,
+          "label": "3,277",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.2B.4k.ttft",
+          "value": 2653.24,
+          "label": "2,653",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.3B.4k.ttft",
+          "value": 2694.63,
+          "label": "2,695",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.4A.4k.ttft",
+          "value": 3269.43,
+          "label": "3,269",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.5A.4k.ttft",
+          "value": 3264.18,
+          "label": "3,264",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.6B.4k.ttft",
+          "value": 2711.36,
+          "label": "2,711",
+          "table": "metax-arms"
+        },
+        {
+          "path": "anchors.pub.4k_ttft_ceil",
+          "value": 3231.4,
+          "label": "×1.01 = 3231.4",
+          "table": "pub-lines"
+        },
+        {
+          "path": "metax.perf.1A.16k.ttft",
+          "value": 27299.16,
+          "label": "27,299",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.2B.16k.ttft",
+          "value": 24685.36,
+          "label": "24,685",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.3B.16k.ttft",
+          "value": 24902.58,
+          "label": "24,903",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.4A.16k.ttft",
+          "value": 27509.49,
+          "label": "27,509",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.5A.16k.ttft",
+          "value": 27243.72,
+          "label": "27,244",
+          "table": "metax-arms"
+        },
+        {
+          "path": "metax.perf.6B.16k.ttft",
+          "value": 24795.91,
+          "label": "24,796",
+          "table": "metax-arms"
+        },
+        {
+          "path": "anchors.pub.16k_ttft_ceil",
+          "value": 27469.1,
+          "label": "×1.01 = 27469.1",
+          "table": "pub-lines"
+        }
+      ],
+      "payload_sha256": "6cf83957366453d92971803b7c223b894c7554a40c04d678c200030ea67bc8ad"
+    },
+    "tianshu-throughput.png": {
+      "digest": "46213606d885ccf2db298ef38fd58a771a5a150074026bec297563f933b8eea4",
+      "points": [
+        {
+          "path": "tianshu.16k.windows[0].base.tp",
+          "value": 913.65,
+          "label": "913.65",
+          "table": "tianshu-raw"
+        },
+        {
+          "path": "tianshu.16k.windows[0].fork.tp",
+          "value": 1330.13,
+          "label": "1330.13",
+          "table": "tianshu-raw"
+        },
+        {
+          "path": "tianshu.16k.windows[1].base.tp",
+          "value": 887.55,
+          "label": "887.55",
+          "table": "tianshu-raw"
+        },
+        {
+          "path": "tianshu.16k.windows[1].fork.tp",
+          "value": 1288.76,
+          "label": "1288.76",
+          "table": "tianshu-raw"
+        },
+        {
+          "path": "tianshu.16k.windows[2].base.tp",
+          "value": 889.88,
+          "label": "889.88",
+          "table": "tianshu-raw"
+        },
+        {
+          "path": "tianshu.16k.windows[2].fork.tp",
+          "value": 1320.45,
+          "label": "1320.45",
+          "table": "tianshu-raw"
+        },
+        {
+          "path": "tianshu.16k.means.base_mean",
+          "value": 897.0266666666666,
+          "label": "897.03",
+          "table": "tianshu-summary"
+        },
+        {
+          "path": "tianshu.16k.means.fork_mean",
+          "value": 1313.1133333333335,
+          "label": "1313.11",
+          "table": "tianshu-summary"
+        },
+        {
+          "path": "tianshu.16k.means.delta_pct",
+          "value": 46.38509446021673,
+          "label": "+46.4%",
+          "table": "tianshu-summary"
+        },
+        {
+          "path": "tianshu.4k.rounds[0].base.tp",
+          "value": 1718.44,
+          "label": "1718.44",
+          "table": "tianshu-raw"
+        },
+        {
+          "path": "tianshu.4k.rounds[0].fork.tp",
+          "value": 1931.34,
+          "label": "1931.34",
+          "table": "tianshu-raw"
+        },
+        {
+          "path": "tianshu.4k.rounds[1].base.tp",
+          "value": 1772.91,
+          "label": "1772.91",
+          "table": "tianshu-raw"
+        },
+        {
+          "path": "tianshu.4k.rounds[1].fork.tp",
+          "value": 1861.56,
+          "label": "1861.56",
+          "table": "tianshu-raw"
+        },
+        {
+          "path": "tianshu.4k.rounds[2].base.tp",
+          "value": 1689.8,
+          "label": "1689.80",
+          "table": "tianshu-raw"
+        },
+        {
+          "path": "tianshu.4k.rounds[2].fork.tp",
+          "value": 1836.64,
+          "label": "1836.64",
+          "table": "tianshu-raw"
+        },
+        {
+          "path": "tianshu.4k.rounds[3].base.tp",
+          "value": 1740.94,
+          "label": "1740.94",
+          "table": "tianshu-raw"
+        },
+        {
+          "path": "tianshu.4k.rounds[3].fork.tp",
+          "value": 1868.88,
+          "label": "1868.88",
+          "table": "tianshu-raw"
+        },
+        {
+          "path": "tianshu.4k.means.base_mean",
+          "value": 1730.5225,
+          "label": "1730.52",
+          "table": "tianshu-summary"
+        },
+        {
+          "path": "tianshu.4k.means.fork_mean",
+          "value": 1874.605,
+          "label": "1874.61",
+          "table": "tianshu-summary"
+        },
+        {
+          "path": "tianshu.4k.means.delta_pct",
+          "value": 8.325953577604462,
+          "label": "+8.33%",
+          "table": "tianshu-summary"
+        }
+      ],
+      "payload_sha256": "b9991b2c2bc28015ba08ae6b4d36714be205e1ad901d92663f83b415ad89742c"
+    },
+    "tianshu-ttft.png": {
+      "digest": "e32b6efff4a9030f40da2d0a449eb4a280f6c3bfad4705d84c9ee9646d3c557c",
+      "points": [
+        {
+          "path": "tianshu.16k.windows[0].base.ttft",
+          "value": 601218.24,
+          "label": "601,218",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.16k.windows[0].fork.ttft",
+          "value": 390526.85,
+          "label": "390,527",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.16k.windows[1].base.ttft",
+          "value": 612526.65,
+          "label": "612,527",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.16k.windows[1].fork.ttft",
+          "value": 402318.9,
+          "label": "402,319",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.16k.windows[2].base.ttft",
+          "value": 607618.22,
+          "label": "607,618",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.16k.windows[2].fork.ttft",
+          "value": 393267.76,
+          "label": "393,268",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.16k.means.ttft_drop_per_round_pct[0]",
+          "value": 35.04407817034959,
+          "label": "下降 35.0%",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.16k.means.ttft_drop_per_round_pct[1]",
+          "value": 34.31813946380945,
+          "label": "下降 34.3%",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.16k.means.ttft_drop_per_round_pct[2]",
+          "value": 35.2771613728107,
+          "label": "下降 35.3%",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.4k.rounds[0].base.ttft",
+          "value": 12833.4,
+          "label": "12,833",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.4k.rounds[0].fork.ttft",
+          "value": 10131.22,
+          "label": "10,131",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.4k.rounds[1].base.ttft",
+          "value": 13545.26,
+          "label": "13,545",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.4k.rounds[1].fork.ttft",
+          "value": 10066.41,
+          "label": "10,066",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.4k.rounds[2].base.ttft",
+          "value": 11669.79,
+          "label": "11,670",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.4k.rounds[2].fork.ttft",
+          "value": 8163.75,
+          "label": "8,164",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.4k.rounds[3].base.ttft",
+          "value": 11486.12,
+          "label": "11,486",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.4k.rounds[3].fork.ttft",
+          "value": 8322.6,
+          "label": "8,323",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.4k.means.ttft_drop_per_round_pct[0]",
+          "value": 21.05583867096794,
+          "label": "下降 21.1%",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.4k.means.ttft_drop_per_round_pct[1]",
+          "value": 25.68315410704557,
+          "label": "下降 25.7%",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.4k.means.ttft_drop_per_round_pct[2]",
+          "value": 30.0437282933112,
+          "label": "下降 30.0%",
+          "table": "tianshu-ttft"
+        },
+        {
+          "path": "tianshu.4k.means.ttft_drop_per_round_pct[3]",
+          "value": 27.54211169655202,
+          "label": "下降 27.5%",
+          "table": "tianshu-ttft"
+        }
+      ],
+      "payload_sha256": "a2ea206efb63b592a993aec4cff85b0d3d7a19f0e5b770632b94d349952a9953"
+    },
+    "metax-mech.png": {
+      "digest": "33a684b8b68aa9b5dc25864879ff47cb893c374f446a8995140f5bb3016bedc4",
+      "points": [
+        {
+          "path": "anchors.mech.idle_before",
+          "value": 12.08,
+          "label": "12.08",
+          "table": "pub-lines"
+        },
+        {
+          "path": "anchors.mech.idle_after",
+          "value": 1.83,
+          "label": "1.83",
+          "table": "pub-lines"
+        },
+        {
+          "path": "anchors.mech.dtoh_before",
+          "value": 43.0,
+          "label": "43",
+          "table": "pub-lines"
+        },
+        {
+          "path": "anchors.mech.dtoh_after",
+          "value": 1.0,
+          "label": "1",
+          "table": "pub-lines"
+        },
+        {
+          "path": "anchors.mech.scan_before",
+          "value": 42.0,
+          "label": "42",
+          "table": "pub-lines"
+        },
+        {
+          "path": "anchors.mech.scan_after",
+          "value": 2.0,
+          "label": "2",
+          "table": "pub-lines"
+        },
+        {
+          "path": "anchors.mech.step_before",
+          "value": 207.6,
+          "label": "207.6",
+          "table": "pub-lines"
+        },
+        {
+          "path": "anchors.mech.step_after",
+          "value": 184.1,
+          "label": "184.1",
+          "table": "pub-lines"
+        }
+      ],
+      "payload_sha256": "ea371efb3543a81bafb47b51ee068e016764c47d0b71760414b85f971e177536"
+    },
+    "accuracy-compare.png": {
+      "digest": "5fb32897d12bf4ee606dee4a18929bb4f76f40d3e358100f21119f40e5d47f43",
+      "points": [
+        {
+          "path": "metax.accuracy.1A.correct",
+          "value": 102.0,
+          "label": "102",
+          "table": "metax-accuracy"
+        },
+        {
+          "path": "metax.accuracy.2B.correct",
+          "value": 102.0,
+          "label": "102",
+          "table": "metax-accuracy"
+        },
+        {
+          "path": "metax.accuracy.3B.correct",
+          "value": 103.0,
+          "label": "103",
+          "table": "metax-accuracy"
+        },
+        {
+          "path": "metax.accuracy.4A.correct",
+          "value": 102.0,
+          "label": "102",
+          "table": "metax-accuracy"
+        },
+        {
+          "path": "metax.accuracy.5A.correct",
+          "value": 103.0,
+          "label": "103",
+          "table": "metax-accuracy"
+        },
+        {
+          "path": "metax.accuracy.6B.correct",
+          "value": 103.0,
+          "label": "103",
+          "table": "metax-accuracy"
+        },
+        {
+          "path": "tianshu.accuracy.baseline_2026-10-13.correct",
+          "value": 102.0,
+          "label": "102",
+          "table": "tianshu-accuracy"
+        },
+        {
+          "path": "tianshu.accuracy.fork_2026-10-21.correct",
+          "value": 101.0,
+          "label": "101",
+          "table": "tianshu-accuracy"
+        },
+        {
+          "path": "tianshu.accuracy.fork_2026-10-22.correct",
+          "value": 102.0,
+          "label": "102",
+          "table": "tianshu-accuracy"
+        },
+        {
+          "path": "tianshu.accuracy.fork_2026-10-23.correct",
+          "value": 102.0,
+          "label": "102",
+          "table": "tianshu-accuracy"
+        },
+        {
+          "path": "anchors.acc.pass_correct",
+          "value": 100.0,
+          "label": "达标线 100",
+          "table": "pub-lines"
+        },
+        {
+          "path": "anchors.acc.official_base",
+          "value": 0.962,
+          "label": "官方基线 101/105",
+          "table": "pub-lines"
+        },
+        {
+          "path": "anchors.acc.questions",
+          "value": 105.0,
+          "label": "105",
+          "table": "pub-lines"
+        }
+      ],
+      "payload_sha256": "05d01eb6b4fff5dcf805828706440892d9efae1b38668c61e3aa8ddc7c1d7293"
+    },
+    "pub-normalized.png": {
+      "digest": "1f4187e6abfb20c19e5dcab9193664edf724fe9148911f72af6c19e6d32a396c",
+      "points": [
+        {
+          "path": "metax.pub_compare.4k.opt_vs_pub_pct",
+          "value": 1.806249093338863,
+          "label": "+1.81%",
+          "table": "pub-compare-tp"
+        },
+        {
+          "path": "metax.pub_compare.4k.arm_opt_mean",
+          "value": 5181.576666666667,
+          "label": "5181.58",
+          "table": "pub-compare-tp"
+        },
+        {
+          "path": "metax.pub_compare.16k.opt_vs_pub_pct",
+          "value": 5.396337668526652,
+          "label": "+5.40%",
+          "table": "pub-compare-tp"
+        },
+        {
+          "path": "metax.pub_compare.16k.arm_opt_mean",
+          "value": 7409.02,
+          "label": "7409.02",
+          "table": "pub-compare-tp"
+        },
+        {
+          "path": "tianshu.pub_compare.4k.opt_vs_pub_pct",
+          "value": -7.564311813058122,
+          "label": "−7.56%",
+          "table": "pub-compare-tp"
+        },
+        {
+          "path": "tianshu.pub_compare.4k.arm_opt_mean",
+          "value": 1874.605,
+          "label": "1874.61",
+          "table": "pub-compare-tp"
+        },
+        {
+          "path": "tianshu.pub_compare.16k.opt_vs_pub_pct",
+          "value": 43.486131599555655,
+          "label": "+43.49%",
+          "table": "pub-compare-tp"
+        },
+        {
+          "path": "tianshu.pub_compare.16k.arm_opt_mean",
+          "value": 1313.1133333333335,
+          "label": "1313.11",
+          "table": "pub-compare-tp"
+        },
+        {
+          "path": "anchors.pub.4k_tp",
+          "value": 5089.645,
+          "label": "5089.645",
+          "table": "pub-lines"
+        },
+        {
+          "path": "anchors.pub.16k_tp",
+          "value": 7029.675,
+          "label": "7029.675",
+          "table": "pub-lines"
+        },
+        {
+          "path": "anchors.pub.ts_4k_tp",
+          "value": 2028.01,
+          "label": "2028.01",
+          "table": "pub-lines"
+        },
+        {
+          "path": "anchors.pub.ts_16k_tp",
+          "value": 915.15,
+          "label": "915.15",
+          "table": "pub-lines"
+        },
+        {
+          "path": "anchors.pub.score_floor",
+          "value": 1.0,
+          "label": "+1",
+          "table": "pub-lines"
+        },
+        {
+          "path": "anchors.pub.tp_floor",
+          "value": 0.99,
+          "label": "0.99",
+          "table": "pub-lines"
+        }
+      ],
+      "payload_sha256": "538304f5073e87d1874e3cd2550774726f2aa1c42080f9c31055f4295833e152"
+    }
+  }
+}

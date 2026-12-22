@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "generator": "export-public.py",
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 940,
+      "sha256": "6120c79d748a8df894e19438ce3062f0d873af43edd39680381ff2644f50f837"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7370,
+      "sha256": "43d23c5cff97c09b4e1af43272162ddfa5722d947513e4190498df187caa9301"
+    },
+    {
+      "path": "patches/README.md",
+      "bytes": 2599,
+      "sha256": "ed2b0747a5a54630cbff1793252a93151c4a70d6d15e60de23ba5df09a270619"
+    },
+    {
+      "path": "patches/files/triton_attn_fl.py",
+      "bytes": 1375,
+      "sha256": "7e37691e1bee0a0bdcf4ebff2fdfdea318aaa44d955b757bc09d4d38f26ea15d"
+    },
+    {
+      "path": "patches/files/triton_unified_attention_fl.py",
+      "bytes": 15334,
+      "sha256": "bf02d388fc2c42b4e15f3c7517d76cd1dfb693e7b72008043016306ee84b77ef"
+    },
+    {
+      "path": "patches/metax-attn-host-hoist.patch",
+      "bytes": 3102,
+      "sha256": "20214c28c0b73a9601398bf032569be8d233579354405f896a51446492cb0ea2"
+    },
+    {
+      "path": "patches/tianshu-dispatch-hooks.patch",
+      "bytes": 2269,
+      "sha256": "9752e6568468335ea5efc9705fe8deb459f1e12fd2a39092cb12abc47a8ff209"
+    },
+    {
+      "path": "report/data/figure-values.json",
+      "bytes": 18829,
+      "sha256": "7a2e90d7300e69157697dab56ea76051a12e270c63ea3b2ffddfa31ee67c9b3b"
+    },
+    {
+      "path": "report/data/report-data.json",
+      "bytes": 46305,
+      "sha256": "56f1c78e0e94fceea10613657eb086c342aa09312a5da54081d63e4bde46bd47"
+    },
+    {
+      "path": "report/figures/accuracy-compare.png",
+      "bytes": 42148,
+      "sha256": "7a3fc63a7aaa72503275d2a9175eefbc94f4af3adda699bd2988b60371c01e88"
+    },
+    {
+      "path": "report/figures/fig-mech-blockq.png",
+      "bytes": 60224,
+      "sha256": "86a6c85a6e2a8801849fd92acb32e67c73a3fac3a034097ff8abaa02a6bcdfa7"
+    },
+    {
+      "path": "report/figures/fig-mech-metax.png",
+      "bytes": 114041,
+      "sha256": "3d9cf62421326dc006b2f8454793a67ecb107ba4dccbccfab8b7202f54406c2b"
+    },
+    {
+      "path": "report/figures/metax-mech.png",
+      "bytes": 54786,
+      "sha256": "35d6c1122597789b9d7943742d4efecbc6b9e193f40ddef2eb0acf422ad584a1"
+    },
+    {
+      "path": "report/figures/perf-throughput.png",
+      "bytes": 80526,
+      "sha256": "7522d5a79d9bbe6113081d1619fc49f9a5842167860927bf6ce441e7d77596a2"
+    },
+    {
+      "path": "report/figures/perf-ttft.png",
+      "bytes": 80119,
+      "sha256": "22d9a4ffed00735da2a9cb059e97eec49105fe4327d794e68166ef10f5cec70e"
+    },
+    {
+      "path": "report/figures/pub-normalized.png",
+      "bytes": 47482,
+      "sha256": "8211e77f1cf288a196ad563836abdb3545c554b43286ea88fac51ec2b161fb93"
+    },
+    {
+      "path": "report/figures/tianshu-throughput.png",
+      "bytes": 67013,
+      "sha256": "139713708b75400405ffa2c97fc7b07d12be0758dc0f52f10ba1ba38946ac3b6"
+    },
+    {
+      "path": "report/figures/tianshu-ttft.png",
+      "bytes": 55662,
+      "sha256": "9680f5093dbfd0a09a6ddd35f6b4e6c8d6e07d207d614642e39df7d39b8fe846"
+    },
+    {
+      "path": "report/official-result.json",
+      "bytes": 1490,
+      "sha256": "7915f0945aba282559aec7ade8a34fc0638fc57f1684ce0773b2f638307ad5b3"
+    },
+    {
+      "path": "report/report.md",
+      "bytes": 29689,
+      "sha256": "5472886dcfdb1b0b1ae85e19050462f7c8f317747421fee3ec78dd6d7f7685cb"
+    },
+    {
+      "path": "report/reproduce.md",
+      "bytes": 15052,
+      "sha256": "631cb191f8f71becc178e59b8062d4c331ca1d176e39f40840b41e33bb4dafa1"
+    },
+    {
+      "path": "verify/reproduce.py",
+      "bytes": 4109,
+      "sha256": "8255b8581a05bb4a190f3a0945a8c921905caad905ee0ab3c95a9dbaa827bcff"
+    },
+    {
+      "path": "verify/throughput.csv",
+      "bytes": 419,
+      "sha256": "aa84fd1cd9f8b5b693a18ae55cbea1e16bf8ddad2322f055c39d3ceb7e42be5f"
+    }
+  ]
+}

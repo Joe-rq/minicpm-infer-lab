@@ -1,0 +1,49 @@
+diff --git a/vllm_fl/dispatch/backends/flaggems/flaggems.py b/vllm_fl/dispatch/backends/flaggems/flaggems.py
+index bc6077a..3793147 100644
+--- a/vllm_fl/dispatch/backends/flaggems/flaggems.py
++++ b/vllm_fl/dispatch/backends/flaggems/flaggems.py
+@@ -184,6 +184,16 @@ class FlagGemsBackend(Backend):
+             print("Using FlagGems attention backend.")
+             return "vllm_fl.dispatch.backends.flaggems.impl.attention.AttentionFLBackend"
+ 
++        # FL fork (#189): prefill BLOCK_Q enlargement via plugin-carried
++        # unified_attention fork. Env selects the tile (8/16).
++        use_triton_attn_fl = os.environ.get("VLLM_FL_TRITON_ATTN_BLOCK_Q", "")
++        if use_triton_attn_fl in ("8", "16"):
++            print(
++                "Using FL TritonAttentionBackend fork "
++                f"(BLOCK_Q={use_triton_attn_fl})."
++            )
++            return "vllm_fl.attention.triton_attn_fl.TritonAttnFLBackend"
++
+         return AttentionBackendEnum.TRITON_ATTN.get_path()
+ 
+     def moe_align_block_size(
+diff --git a/vllm_fl/dispatch/backends/vendor/iluvatar/iluvatar.py b/vllm_fl/dispatch/backends/vendor/iluvatar/iluvatar.py
+index 0c7758e..4d6c1a6 100644
+--- a/vllm_fl/dispatch/backends/vendor/iluvatar/iluvatar.py
++++ b/vllm_fl/dispatch/backends/vendor/iluvatar/iluvatar.py
+@@ -10,6 +10,7 @@ Iluvatar uses a CUDA-compatible architecture.
+ from __future__ import annotations
+ 
+ import logging
++import os
+ from typing import Optional, Union
+ 
+ import torch
+@@ -483,4 +484,15 @@ class IluvatarBackend(Backend):
+         # DependencyFinder can hash the kernel without AttributeError on
+         # triton < 3.3.  The kernel itself uses USE_TD=False at runtime, so
+         # the stub is never called.
++
++        # FL fork (#189): prefill BLOCK_Q enlargement via plugin-carried
++        # unified_attention fork. Env selects the tile (8/16).
++        use_triton_attn_fl = os.environ.get("VLLM_FL_TRITON_ATTN_BLOCK_Q", "")
++        if use_triton_attn_fl in ("8", "16"):
++            print(
++                "Using FL TritonAttentionBackend fork "
++                f"(BLOCK_Q={use_triton_attn_fl})."
++            )
++            return "vllm_fl.attention.triton_attn_fl.TritonAttnFLBackend"
++
+         return AttentionBackendEnum.TRITON_ATTN.get_path()
